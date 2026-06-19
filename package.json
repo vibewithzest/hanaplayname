@@ -1,0 +1,18 @@
+{
+  "name": "hanaplay",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HanaPlay — Fast Anime Streaming",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0"
+  },
+  "dependencies": {
+    "fuse.js": "^7.0.0",
+    "hls.js": "^1.5.0"
+  }
+}
